@@ -1,0 +1,3153 @@
+Array
+(
+    [address] => rjdvd0615@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjdvd0615
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 14:07:45.575
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:29:54.609
+)
+
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:29:54.609
+)
+
+Array
+(
+    [address] => santoswendell1@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.547
+)
+
+Array
+(
+    [address] => santoswendell15@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell15
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.439
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.753
+)
+
+Array
+(
+    [address] => santoswendell1@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.547
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.753
+)
+
+Array
+(
+    [address] => santoswendell101@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell101
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.270
+)
+
+Array
+(
+    [address] => santoswendell1010@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1010
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.390
+)
+
+Array
+(
+    [address] => asdasd@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => asdasd
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => Www
+    [lastname] => Uuuu
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:35.172
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:29:54.609
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:29:54.609
+)
+
+Array
+(
+    [address] => santoswendell15@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell15
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.439
+)
+
+Array
+(
+    [address] => santoswendell1@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.547
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.753
+)
+
+Array
+(
+    [address] => santoswendell101@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell101
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.270
+)
+
+Array
+(
+    [address] => santoswendell1010@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1010
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.390
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:29:54.609
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.co
+    [status] => invalid
+    [sub_status] => possible_typo
+    [free_email] => 
+    [did_you_mean] => santoswendell158@gmail.com
+    [account] => santoswendell158
+    [domain] => gmail.co
+    [domain_age_days] => 5408
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:45:30.926
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:29:54.609
+)
+
+Array
+(
+    [address] => santoswendell158@gmaail.com
+    [status] => invalid
+    [sub_status] => possible_typo
+    [free_email] => 
+    [did_you_mean] => santoswendell158@gmail.com
+    [account] => santoswendell158
+    [domain] => gmaail.com
+    [domain_age_days] => 7564
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:49:16.857
+)
+
+Array
+(
+    [address] => santoswendell158@gmaasdil.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmaasdil.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:49:16.898
+)
+
+Array
+(
+    [address] => santoswendell158@gmaasil.com
+    [status] => invalid
+    [sub_status] => does_not_accept_mail
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmaasil.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:49:16.906
+)
+
+Array
+(
+    [address] => santoswendell158@gmaasil.com
+    [status] => invalid
+    [sub_status] => does_not_accept_mail
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmaasil.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:49:16.906
+)
+
+Array
+(
+    [address] => santoswendell158@gmaail.com
+    [status] => invalid
+    [sub_status] => possible_typo
+    [free_email] => 
+    [did_you_mean] => santoswendell158@gmail.com
+    [account] => santoswendell158
+    [domain] => gmaail.com
+    [domain_age_days] => 7564
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:49:16.857
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:29:54.609
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:51:43.247
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:51:43.247
+)
+
+Array
+(
+    [address] => santoswendell15@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell15
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.439
+)
+
+Array
+(
+    [address] => santoswendell1@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.547
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.753
+)
+
+Array
+(
+    [address] => santoswendell101@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell101
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.270
+)
+
+Array
+(
+    [address] => santoswendell1010@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1010
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.390
+)
+
+Array
+(
+    [address] => santoswendell101@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell101
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.270
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.753
+)
+
+Array
+(
+    [address] => santoswendell101@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell101
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.270
+)
+
+Array
+(
+    [address] => santoswendell1010@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1010
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.390
+)
+
+Array
+(
+    [address] => santoswendell101@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell101
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:07.270
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.753
+)
+
+Array
+(
+    [address] => santoswendell1@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:40:00.547
+)
+
+Array
+(
+    [address] => santoswend@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswend
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:19.519
+)
+
+Array
+(
+    [address] => santoswendell@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:19.298
+)
+
+Array
+(
+    [address] => santoswendel@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendel
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:19.404
+)
+
+Array
+(
+    [address] => santoswende@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswende
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:19.455
+)
+
+Array
+(
+    [address] => santoswen@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswen
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:20.114
+)
+
+Array
+(
+    [address] => santosw@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santosw
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => Christine santos
+    [lastname] => Sat dec 11 15:06:51 cst 2010
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:21.491
+)
+
+Array
+(
+    [address] => sant@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => sant
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:21.651
+)
+
+Array
+(
+    [address] => santo@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santo
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:21.652
+)
+
+Array
+(
+    [address] => san@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => san
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => Sandra
+    [lastname] => Callands
+    [gender] => female
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:21.760
+)
+
+Array
+(
+    [address] => santoswe@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswe
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:20.217
+)
+
+Array
+(
+    [address] => santos@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santos
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => Julie
+    [lastname] => Santos
+    [gender] => female
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:22.144
+)
+
+Array
+(
+    [address] => sa@gmail.com
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:23.309
+)
+
+Array
+(
+    [address] => r@gmail.com
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:23.513
+)
+
+Array
+(
+    [address] => s@gmail.com
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:23.543
+)
+
+Array
+(
+    [address] => rj@gmail.com
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:23.601
+)
+
+Array
+(
+    [address] => rj@gmail.com
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:23.601
+)
+
+Array
+(
+    [address] => rjv@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjv
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:23.674
+)
+
+Array
+(
+    [address] => rjd@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjd
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => Rj
+    [lastname] => Durflinger
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:24.843
+)
+
+Array
+(
+    [address] => rjdv@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjdv
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:25.278
+)
+
+Array
+(
+    [address] => rjdvd@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjdvd
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:25.278
+)
+
+Array
+(
+    [address] => rjdvd0@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjdvd0
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:25.511
+)
+
+Array
+(
+    [address] => rjdvd061@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjdvd061
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:25.496
+)
+
+Array
+(
+    [address] => rjdvd0615@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjdvd0615
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:26.041
+)
+
+Array
+(
+    [address] => rjdvd06@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjdvd06
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:26.214
+)
+
+Array
+(
+    [address] => rjdvd0615@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => rjdvd0615
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:53:26.041
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:51:43.247
+)
+
+Array
+(
+    [address] => santoswendell158@gmaial.com
+    [status] => do_not_mail
+    [sub_status] => global_suppression
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmaial.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:07.924
+)
+
+Array
+(
+    [address] => santoswendell158@gmaiadl.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmaiadl.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:08.634
+)
+
+Array
+(
+    [address] => santoswendell158@gmaiadal.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmaiadal.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:08.733
+)
+
+Array
+(
+    [address] => santoswendell158@gamail.com
+    [status] => invalid
+    [sub_status] => possible_typo
+    [free_email] => 
+    [did_you_mean] => santoswendell158@gmail.com
+    [account] => santoswendell158
+    [domain] => gamail.com
+    [domain_age_days] => 7794
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:24.124
+)
+
+Array
+(
+    [address] => santoswendell158@gasdsmail.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gasdsmail.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:24.337
+)
+
+Array
+(
+    [address] => santoswendell158@gasdsamail.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gasdsamail.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:24.308
+)
+
+Array
+(
+    [address] => santoswendell158@gasmail.com
+    [status] => invalid
+    [sub_status] => does_not_accept_mail
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gasmail.com
+    [domain_age_days] => 2418
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:24.083
+)
+
+Array
+(
+    [address] => santoswendell158@gasdsadmail.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gasdsadmail.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:24.724
+)
+
+Array
+(
+    [address] => santoswendell158@gasdmail.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gasdmail.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:24.875
+)
+
+Array
+(
+    [address] => santoswendell158@gasdsadamail.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gasdsadamail.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:25.562
+)
+
+Array
+(
+    [address] => santoswendell158@gasdsadasmail.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gasdsadasmail.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:25.803
+)
+
+Array
+(
+    [address] => santoswendell158@gasdsadasdmail.com
+    [status] => invalid
+    [sub_status] => no_dns_entries
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gasdsadasdmail.com
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:57:25.936
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.coma
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.264
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comasd
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.439
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comasdas
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.965
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comasda
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.887
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comasdasd
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:01.005
+)
+
+Array
+(
+    [address] => santoswendeall158@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendeall158
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:11.484
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10717
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 15:51:43.247
+)
+
+Array
+(
+    [address] => santoswendell1as58@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1as58
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:05:30.953
+)
+
+Array
+(
+    [address] => santoswendell1a58@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1a58
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:05:30.988
+)
+
+Array
+(
+    [address] => santoswendell1asd58@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1asd58
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:05:31.005
+)
+
+Array
+(
+    [address] => santoswendell1asda58@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell1asda58
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:05:31.041
+)
+
+Array
+(
+    [address] => sanatoswendell158@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => sanatoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:06:26.039
+)
+
+Array
+(
+    [address] => sanastoswendell158@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => sanastoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:06:26.120
+)
+
+Array
+(
+    [address] => sanasdtoswendell158@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => sanasdtoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:06:26.160
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10718
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:06:55.013
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.coma
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.264
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comas
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.416
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comasd
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.439
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comasda
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.887
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comasdas
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:00.965
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.comasdasd
+    [status] => invalid
+    [sub_status] => failed_syntax_check
+    [free_email] => 
+    [did_you_mean] => 
+    [account] => 
+    [domain] => 
+    [domain_age_days] => 
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-15 16:00:01.005
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+tatus] => possible_typo
+    [free_email] => 
+    [did_you_mean] => guiaodirk@gmail.com
+    [account] => guiaodirk
+    [domain] => gmail.co
+    [domain_age_days] => 5409
+    [smtp_provider] => 
+    [mx_found] => false
+    [mx_record] => 
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 01:34:00.897
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:25.145
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:43.313
+)
+
+Array
+(
+    [address] => santoswendakell10@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendakell10
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:46.914
+)
+
+Array
+(
+    [address] => santoswendaklell10@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendaklell10
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:46.916
+)
+
+Array
+(
+    [address] => santoswendaell10@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendaell10
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:46.939
+)
+
+Array
+(
+    [address] => santoswendaklsjdell10@gmail.com
+    [status] => invalid
+    [sub_status] => mailbox_not_found
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendaklsjdell10
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:47.064
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:25.145
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [address] => santoswendell10@gmail.com
+    [status] => valid
+    [sub_status] => 
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell10
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:43.313
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:25.145
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:25.145
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [address] => santoswendell158@gmail.com
+    [status] => valid
+    [sub_status] => alternate
+    [free_email] => 1
+    [did_you_mean] => 
+    [account] => santoswendell158
+    [domain] => gmail.com
+    [domain_age_days] => 10719
+    [smtp_provider] => google
+    [mx_found] => true
+    [mx_record] => alt1.gmail-smtp-in.l.google.com
+    [firstname] => 
+    [lastname] => 
+    [gender] => 
+    [country] => 
+    [region] => 
+    [city] => 
+    [zipcode] => 
+    [processed_at] => 2024-12-17 03:01:25.145
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
+Array
+(
+    [error] => Invalid API key or your account ran out of credits
+)
+
